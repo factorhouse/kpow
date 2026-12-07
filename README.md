@@ -39,11 +39,11 @@ Kpow can be run directly using Docker for local development, testing, or product
 
 #### Community Edition image:
 
-`docker pull factorhouse/kpow-ce:97.1`
+`docker pull factorhouse/kpow-ce:97.2`
 
 #### Enterprise Edition image:
 
-`docker pull factorhouse/kpow:97.1`
+`docker pull factorhouse/kpow:97.2`
 
 ### Kubernetes (Helm)
 
