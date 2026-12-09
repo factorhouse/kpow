@@ -11,7 +11,7 @@ LABEL name="Factor Platform" \
       summary="Empower engineers, analysts and business leaders with a platform that unifies management of your entire data ecosystem, starting with Apache Kafka®, Flink®, Iceberg®, and Spark®." \
       description="A unified control plane for real-time data streaming that brings together Apache Kafka®, Apache Flink®, and beyond. Built for scale, engineered for speed. Factor Platform delivers full visibility and control across technologies, regions, and teams."
 
-COPY resources/eula-factor-platform.txt /licenses/eula.txt
+COPY resources/eula-factor-house.txt /licenses/eula.txt
 COPY target/platform-java25-standalone.jar /opt/factorhouse/lib/factor-platform.jar
 
 EXPOSE 3000
