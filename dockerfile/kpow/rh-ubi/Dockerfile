@@ -1,4 +1,4 @@
-FROM eclipse-temurin:25-jre-ubi10-minimal
+FROM registry.access.redhat.com/ubi9/openjdk-25:1.24
 
 ARG VERSION
 ARG RELEASE
@@ -11,9 +11,11 @@ LABEL name="Kpow for Apache Kafka" \
       summary="Kpow is a toolkit for engineers who build, manage, and maintain systems powered by Apache Kafka." \
       description="Kpow features a rich data-oriented UI, specialized dashboards that deliver instant visibility into Kafka Clusters, Schema Registries, and Connect Installations, and developer tools that allow engineers to get to the heart of their systems quickly."
 
-COPY resources/eula.txt /licenses/eula.txt
-COPY target/kpow-java25-gcp-standalone.jar /opt/factorhouse/lib/kpow.jar
-COPY resources/entrypoint.sh /usr/local/bin/kpow.sh
+USER 0
+
+ADD --chmod=044 resources/eula-kpow.txt /licenses/eula.txt
+ADD --chmod=044 target/kpow-java25-standalone.jar /opt/factorhouse/lib/kpow.jar
+ADD --chmod=044 resources/entrypoint.sh /usr/local/bin/kpow.sh
 
 RUN groupadd -g 1001 factorhouse && \
     useradd -r -u 1001 -g factorhouse factorhouse

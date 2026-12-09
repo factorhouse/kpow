@@ -11,7 +11,7 @@ LABEL name="Kpow for Apache Kafka" \
       summary="Kpow is a toolkit for engineers who build, manage, and maintain systems powered by Apache Kafka." \
       description="Kpow features a rich data-oriented UI, specialized dashboards that deliver instant visibility into Kafka Clusters, Schema Registries, and Connect Installations, and developer tools that allow engineers to get to the heart of their systems quickly."
 
-COPY resources/eula.txt /licenses/eula.txt
+COPY resources/eula-kpow.txt /licenses/eula.txt
 COPY target/kpow-java25-compat-standalone.jar /opt/factorhouse/lib/kpow.jar
 
 EXPOSE 3000
