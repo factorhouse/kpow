@@ -1,7 +1,5 @@
 # Kpow — Enterprise-grade UI for Apache Kafka®
 
-![Docker Pulls](https://img.shields.io/docker/pulls/factorhouse/kpow)
-![Docker Stars](https://img.shields.io/docker/stars/factorhouse/kpow)
 [![Artifact HUB](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/kpow)](https://artifacthub.io/packages/helm/factor-house/kpow)
 
 Kpow is an enterprise-grade Kafka UI and engineering toolkit for Apache Kafka®.
