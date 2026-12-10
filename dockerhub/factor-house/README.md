@@ -8,7 +8,7 @@ Dockerfile for [Factor Platform](https://factorhouse.io/platform) - A unified co
 - **Where to get help**: [GitHub](https://github.com/factorhouse/docker), [Factor Platform documentation](http://docs.factorhouse.io/platform/), [Support Hub](https://factorhouse.io/support)
 - **Where to file issues**: https://github.com/factorhouse/docker/issues
 - **Image updates**: https://github.com/factorhouse/docker/tags
-- **Source of this description**: [dockerhub/factor-platform/README.md](https://github.com/factorhouse/docker/blob/main/dockerhub/factor-platform/README.md)
+- **Source of this description**: [dockerhub/factor-house/README.md](https://github.com/factorhouse/docker/blob/main/dockerhub/factor-house/README.md)
 
 ## Supported tags respective `Dockerfile` links
 
